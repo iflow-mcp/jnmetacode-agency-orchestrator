@@ -1,5 +1,5 @@
 {
-  "name": "agency-orchestrator",
+  "name": "@iflow-mcp/jnmetacode-agency-orchestrator",
   "version": "0.6.6",
   "description": "Multi-agent YAML workflow engine — 211 AI roles, auto DAG parallelism, zero code. One sentence → multiple AI roles collaborate → complete plan in minutes. 10 LLM providers, 7 need no API key.",
   "keywords": [
@@ -52,8 +52,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "agency-orchestrator": "dist/cli.js",
-    "ao": "dist/cli.js"
+    "iflow-mcp_jnmetacode-agency-orchestrator": "dist/cli.js"
   },
   "exports": {
     ".": {
